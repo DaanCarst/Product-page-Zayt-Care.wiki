@@ -1,0 +1,1 @@
+Het integren van deze website heb ik natuurlijk gewoon nog via github gedaan, ik heb geprobeerd om met dit project zoveel mogelijk github commits te doen zodat ik het later allemaal makkelijk terug kan vinden.
