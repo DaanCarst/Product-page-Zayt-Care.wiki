@@ -1,0 +1,4 @@
+Toen ik aankwam bij de opleiding van minor ondernemen en te horen kreeg wie mijn opdracht gever zou zijn was ik meteen even gaan rondkijken op hun website en social media van wie hun zijn en wat hun doen. Hier kwam ik er dus achter dat ik een opdracht had voor ZaytCare, hun zijn een startup die producten verkopen voor onder anmdere je haar en nagels.
+
+Vervolgens kon ik langs bij de opdrachtgever om hun wat vragen te stellen over de opdracht en wat ze precies van mij zouden verwachten. hier heb ik uiteindelijk een debriefing over geschreven zodat hun begrijpen dat ik weet wat de opdracht is, het duurde wel even voordat dit kon omdat hun ook nog niet echt wisten wat de opdracht zou kunnen zijn.
+[Debriefing ZaytCare.docx](https://github.com/DaanCarst/Product-page-Zayt-Care/files/10527300/Debriefing.ZaytCare.docx)
